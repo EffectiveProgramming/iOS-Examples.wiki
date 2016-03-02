@@ -50,3 +50,6 @@ class FirstViewController: UIViewController, UIViewControllerTransitioningDelega
 
 }
 ```
+## References
+
+- Ray Wenderlich's [iOS Animation Tutorial: Custom View Controller Presentation Transitions](http://www.raywenderlich.com/113845/ios-animation-tutorial-custom-view-controller-presentation-transitions)
