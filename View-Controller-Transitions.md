@@ -1,4 +1,4 @@
-## Protocols
+## Relevant Protocols and Classes
 
 - `UIViewControllerAnimatedTransitioning`
 - `UIViewControllerTransitioningDelegate`
