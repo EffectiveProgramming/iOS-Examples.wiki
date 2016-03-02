@@ -8,6 +8,22 @@
 
 - the animation occurs in a class that conforms to `UIViewControllerAnimatedTransitioning`
 
+```
+import UIKit
+
+class MyAnimatedTransition: NSObject, UIViewControllerAnimatedTransitioning {
+    
+    func transitionDuration(transitionContext: UIViewControllerContextTransitioning?) -> NSTimeInterval {
+        return ...
+    }
+
+    func animateTransition(transitionContext: UIViewControllerContextTransitioning) {
+        ...
+    }
+    
+}
+```
+
 ## UIViewControllerTransitioningDelegate
 
 - the instance of `UIViewControllerAnimatedTransitioning` used for a transition must be returned by the inbound view controller's `transitionDelegate: UIViewControllerTransitioningDelegate`
