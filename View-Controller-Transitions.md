@@ -6,10 +6,24 @@
 
 ## High Level Usage
 
-- animation generally occurs in a class that conforms to `UIViewControllerAnimatedTransitioning`
-- the instance of `UIViewControllerAnimatedTransitioning` used for a transition is typically returned by a `UIViewControllerTransitioningDelegate` which is set on the `UIViewController`
-- often, the outbound view controller` conforms `UIViewControllerTransitionDelgate` and is set on the inbound view controller's transitionDelegate property
+- the animation occurs in a class that conforms to `UIViewControllerAnimatedTransitioning`
+- the instance of `UIViewControllerAnimatedTransitioning` used for a transition must be returned by the inbound view controller's `transitionDelegate: UIViewControllerTransitioningDelegate`
+- often, the outbound view controller` conforms to said `UIViewControllerTransitioningDelegate`
 
 ```
-inboundViewController.transitioningDelegate = transitioningDelegate
+class FirstViewController: UIViewController, UIViewControllerTransitioningDelegate {
+
+    func foo() {
+        // &hellip;
+        let inboundViewController = &hellip;
+        inboundViewController.transitioningDelegate = transitioningDelegate
+        self.presentViewController(inboundViewController, &hellip;
+        // &hellip;
+    }
+
+    func animationControllerForPresentedController(&hellip;) {
+        return &hellip;
+    }
+
+}
 ```
